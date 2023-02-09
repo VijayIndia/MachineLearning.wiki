@@ -15,6 +15,8 @@ Python Declaration | Usage
 -- | --
 x=5 | No need to specify int x=5
 x=6<br> x=“Changed” | Even i can reassign from Integer to String , its accepted
+a == b | It will check for the values are equal 
+a is b | It will check whether the address of both the objects are same or not
 print(“StrPrint”)<br> print(‘Strprint’) | It allows single quotes & double quotes for string
 print(8/3) | Floating Division , 2.666
 print(8//3) | Integer Division and gives the floor,<br> Result is 2
@@ -28,8 +30,24 @@ cmd = input("Enter Command:")<br> while cmd != "quit":<br> &emsp;print(cmd)| Get
 
 Functions in Python:<br>
 
-
+Python Functions | Usage
+-- | --
+def isEven(num):<br> &emsp; return num%2==0 | Basic Function to return value
+def hcf(a,b):<br> &emsp; while a!=0 and b!=0:<br> &emsp;&emsp;&emsp;a=a%b | Combining a and b conditions
 
 
 DataStructures Mapping between Python and Java:
 
+Python |  
+-- | --
+marks= [10,20,30,50,60,”string”] | i)Arrays in python are called Lists <br> ii)Different Datatypes are supported in same list
+marks[0] -> Output : 10<br> marks[-1] -> Output:string<br> | 0 -> indexing for list from beginning <br> -1 -> index for list from end <br> It supports Negative Index, where negative index starts from the last element(-1)<br>
+marks[1:4] -> Output 20,30,50 | Its called slicing, it output value from 1st index to less than 4th index
+print(len(marks)) | It provides the length of the array , like .length() in java
+print(max(marks)) | Finds Max of Marks list
+print(sum(marks)) | Finds sum of Marks list
+[1,2,3]+[4,5] -> Output [1,2,3,4,5] | Concatenates the list 
+for v in marks:<br> &emsp; print(v) <br>&emsp;&emsp;(or)<br> for i in range(len(marks)):<br> &emsp; print(marks[i])<br>&emsp;&emsp; (or)<br> for i,v in enumerate(marks):<br> &emsp;&emsp;print(i,v) //prints index & value | Print the Marks
+a=[10,20,30]<br> d= list(a)<br> e=a[0:3]| list() - Converting to a list(if its already a list , then also converts to list)<br> [0:3] - Taking elements from index 0 to 3<br>[0:] - It starts from 0 and goes till end<br> [:3] - It starts from 0 and goes till 3 
+a=[10,20,30]<br>c=list(a)<br>d=a[:]<br>e=a.copy() | Different types to copy list
+a=[10,20,30]<br>b=a | Here b won't have a copy of list , instead b have reference to a's address
