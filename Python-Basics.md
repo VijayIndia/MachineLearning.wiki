@@ -38,7 +38,7 @@ def hcf(a,b):<br> &emsp; while a!=0 and b!=0:<br> &emsp;&emsp;&emsp;a=a%b | Comb
 
 DataStructures Mapping between Python and Java:
 
-Python |  
+List DataStructure | Usage 
 -- | --
 marks= [10,20,30,50,60,”string”] | i)Arrays in python are called Lists <br> ii)Different Datatypes are supported in same list
 marks[0] -> Output : 10<br> marks[-1] -> Output:string<br> | 0 -> indexing for list from beginning <br> -1 -> index for list from end <br> It supports Negative Index, where negative index starts from the last element(-1)<br>
@@ -50,6 +50,8 @@ print(sum(marks)) | Finds sum of Marks list
 marks= [1,2,3]<br> marks.append(5)<br> print(marks) | Append(Add at the end) of the list,<br> Output -> [1,2,3,5]
 marks.insert(0,100) | Insert at specific index<br> Syntax :(index,Value to be inserted)
 marks.pop()| Value which is removed at the end <br> output ->5 
+marks.remove(value) | First occurence of that value will be removed
+marks.pop(index) | Removes at specific index
 for v in marks:<br> &emsp; print(v) <br>&emsp;&emsp;(or)<br> for i in range(len(marks)):<br> &emsp; print(marks[i])<br>&emsp;&emsp; (or)<br> for i,v in enumerate(marks):<br> &emsp;&emsp;print(i,v) //prints index & value | Print the Marks
 a=[10,20,30]<br> d= list(a)<br> e=a[0:3]| list() - Converting to a list(if its already a list , then also converts to list)<br> [0:3] - Taking elements from index 0 to 3<br>[0:] - It starts from 0 and goes till end<br> [:3] - It starts from 0 and goes till 3 
 a=[10,20,30]<br>c=list(a)<br>d=a[:]<br>e=a.copy() | Different types to copy list
@@ -59,4 +61,15 @@ mat * 2 | Duplicates the matrix [ [10,20,30],[40,50,60],[10,20,30],[40,50,60]] <
 result = [x**2 for x in range(1,5)]<br> print(result) | {x^2 | x E (1,5)} Its also called List Comprehension
 result = [x**2 for x in range(1,10) if x > 5] | V(for all symbol) should be replaced with for loop , |(such that Symbol) should be replaced with if condition
  
- 
+
+String DataStructure | Usage
+-- | --
+S = “Hello World” <br>print(S[0]) | Output : H<br> It can print specific character
+print(S[-1]) | Output : d<br> It prints from last index
+print(S[1:4]) | Output : ell <br> Slicing Example
+print(s[1:10:2]) | Step Slicing (Step Size can be increased) <br> Output: el ol
+print(s[:5]) | Output : Hello (From beginning to less than 5)
+s[0]='Y'(Not allowed) | This is not allowed , as its immutable
+a="Hello"<br> b=a <br> a="Yello"<br> print(a) // Yello <br> print(b)// Hello | Reason for a & b prints different values bcoz <br> 'a' we have created a new memory point & b points to old memory
+
+  
