@@ -46,8 +46,17 @@ marks[1:4] -> Output 20,30,50 | Its called slicing, it output value from 1st ind
 print(len(marks)) | It provides the length of the array , like .length() in java
 print(max(marks)) | Finds Max of Marks list
 print(sum(marks)) | Finds sum of Marks list
-[1,2,3]+[4,5] -> Output [1,2,3,4,5] | Concatenates the list 
+[1,2,3]+[4,5] -> Output [1,2,3,4,5] | Concatenates the list
+marks= [1,2,3]<br> marks.append(5)<br> print(marks) | Append(Add at the end) of the list,<br> Output -> [1,2,3,5]
+marks.insert(0,100) | Insert at specific index<br> Syntax :(index,Value to be inserted)
+marks.pop()| Value which is removed at the end <br> output ->5 
 for v in marks:<br> &emsp; print(v) <br>&emsp;&emsp;(or)<br> for i in range(len(marks)):<br> &emsp; print(marks[i])<br>&emsp;&emsp; (or)<br> for i,v in enumerate(marks):<br> &emsp;&emsp;print(i,v) //prints index & value | Print the Marks
 a=[10,20,30]<br> d= list(a)<br> e=a[0:3]| list() - Converting to a list(if its already a list , then also converts to list)<br> [0:3] - Taking elements from index 0 to 3<br>[0:] - It starts from 0 and goes till end<br> [:3] - It starts from 0 and goes till 3 
 a=[10,20,30]<br>c=list(a)<br>d=a[:]<br>e=a.copy() | Different types to copy list
 a=[10,20,30]<br>b=a | Here b won't have a copy of list , instead b have reference to a's address
+mat = [ [10,20,30], [40,50,60]] | 2 dimensional list or nested list <br> mat[0] = [1,2] <br> mat[0][0] = 1
+mat * 2 | Duplicates the matrix [ [10,20,30],[40,50,60],[10,20,30],[40,50,60]] <br>not what we expect like each element multiplied by 2 
+result = [x**2 for x in range(1,5)]<br> print(result) | {x^2 | x E (1,5)} Its also called List Comprehension
+result = [x**2 for x in range(1,10) if x > 5] | V(for all symbol) should be replaced with for loop , |(such that Symbol) should be replaced with if condition
+ 
+ 
