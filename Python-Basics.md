@@ -70,6 +70,9 @@ print(S[1:4]) | Output : ell <br> Slicing Example
 print(s[1:10:2]) | Step Slicing (Step Size can be increased) <br> Output: el ol
 print(s[:5]) | Output : Hello (From beginning to less than 5)
 s[0]='Y'(Not allowed) | This is not allowed , as its immutable
-a="Hello"<br> b=a <br> a="Yello"<br> print(a) // Yello <br> print(b)// Hello | Reason for a & b prints different values bcoz <br> 'a' we have created a new memory point & b points to old memory
-
-  
+a="Hello"<br> b=a <br> a="Yello"<br> print(a) // Yello <br> print(b)// Hello | Reason for a & b prints different values bcoz <br> 'a' we have created a new memory point & b points to old memory point
+id(a) | Provides the hashed Version of a (kind of address)
+a="hello"<br> b=a<br> c=str(a)<br> d=a[:]<br> e="hello" <br> f="hel"+""+"lo" <br> print(a is a)<br> print(b is a)<br> print(c is a)<br> print(d is a)<br> print(e is a)<br> print(f is a) | Different types to create String(Diff is For list it will show different address because its mutable but here its immutable so creating same point)  
+print(s.index("e"))  | prints the index at which the element is present
+print(s.index("o"))  | Here is 'o' is present twice, but it checks from left side and return the first index
+print(s.index("o",5)) | Starting index for searching (5 is the starting index) 
