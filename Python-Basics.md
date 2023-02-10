@@ -30,15 +30,15 @@ or | Java's or symbol
 and | Java's && Symbol 
 not | Java's ! Symbol
 
-Functions in Python:<br>
+**Functions in Python:**<br>
 
 Python Functions | Usage
 -- | --
 def isEven(num):<br> &emsp; return num%2==0 | Basic Function to return value
 def hcf(a,b):<br> &emsp; while a!=0 and b!=0:<br> &emsp;&emsp;&emsp;a=a%b | Combining a and b conditions
+double = lambda x: 2*x | This is the way of creating function in 1 line , where x is input parameter and 2*x is the output return value
 
-
-DataStructures Mapping between Python and Java:
+**DataStructures Mapping between Python and Java:**
 
 List DataStructure | Usage 
 -- | --
@@ -63,8 +63,9 @@ mat * 2 | Duplicates the matrix [ [10,20,30],[40,50,60],[10,20,30],[40,50,60]] <
 result = [x**2 for x in range(1,5)]<br> print(result) | {x^2 | x E (1,5)} Its also called List Comprehension
 result = [x**2 for x in range(1,10) if x > 5] | V(for all symbol) should be replaced with for loop , |(such that Symbol) should be replaced with if condition
  
-Strings:
-Python supports single quotes string, double quotes string, three quotes string(Used for preserving space)
+**Strings DataStructure:**<br>
+&emsp;&emsp;&emsp;&emsp;Python supports single quotes string, double quotes string, three quotes string(Used for preserving space)<br>
+
 String DataStructure | Usage
 -- | --
 S = “Hello World” <br>print(S[0]) | Output : H<br> It can print specific character
@@ -85,4 +86,60 @@ print(s.startswith("he"))|False
 print(web.lower().startswith("https")) | True
 email = '''Hi  <br>Hello <br>&emsp;World''' <br> print(email) | Spaces are preserved in this 3 quoted string
 length=3<br> s = "Length of this is"+str(length)<br> s = f"Length of this is {length}" | There are 2 ways to represent string and variable together ,<br> 1)str(number) and adding to String <br> 2)f"Str {variable}" <br> 
-    
+sentence="hello how are you"<br> words = sentence.split()<br> len(words) | provides the number of words in a sentence
+
+**Tuple DataStructure:**
+
+&emsp;&emsp;&emsp;&emsp;Default DataStructure when a comma seperated value is Tuple datastructure
+
+Tuple DataStructure | Usage
+-- | --
+t1= (1,2,3,4)<br> print(t1)<br> print(t1[0]) | It’s similar to list, the only difference is tuples are immutable <br> All other options are allowed
+t1=0//Not allowed | Not allowed as its immutable
+(1,2)*3 => (1,2,1,2,1,2) | This is similar to list
+tuple([3,4,5])<br> Output is (3,4,5) | Constructor for converting list to tuple, Similar to str(),list()
+(10) // Not Allowed <br> print((10)) | When only 1 element is present in a tuple , python won’t consider as a tuple , bcoz Ex: (3*2)=>(6), this is just a calculation value and not a tuple , so it confuses between calculation & tuple
+(100,) | Inorder to consider a tuple with a single value , we use this(just to avoid the previous line problem)
+t1 = (100,200,300)<br> t2=t1<br>print(t2) | Output -> (100,200,300)
+a,b,c = t1<br> print(a) | Output -> 100, this is called as unpacked<br>Tuple is unpacked into 3 variables
+def foo():<br> &emsp;return 100,200,300 <br> t3=foo()<br> print(t3)<br> | Output -> (100,200,300) 
+t4= 4,5,6<br> print(t4) | Output -> (4,5,6), Default tuple is provided
+
+**Dictionary DataStructure:**<br>
+ &emsp;&emsp;&emsp;&emsp;Its similar to Hashmap 
+
+Dictionary DataStructure | Usage
+-- | --
+d={<br>"Anne":"12345",<br> "Bill": 3242<br>}<br> print(d) | Output-> {"Anne":"12345", "Bill": 3242}     
+d["Anne"]| Output -> 12345
+d["Don"]=67890 <br> print(d) | Adding a new Value to the dictionary <br> Output-> {"Anne":"12345", "Bill": 3242 , "Don":67890}
+d.pop(key) | Deleting element by key only is possible
+d = dict(a=1,b=2,c=3) | constructor for creating a dictionary is dict()
+d3 = dict([('Anne',123),('Bill',345)])| Dict created from a list of Tuples 
+d3.keys() | Provides List of keys
+d3.values() | Provides List of values
+
+**Sets DataStructure:** <br>
+  &emsp;&emsp;&emsp;&emsp;Its unordered and doesn't allow duplicates<br>
+Sets DataStructure | Usage
+-- | --
+s1={} | This is a set 
+s1={1,2,3,4,5,2,3} | Only Unique values are permitted , duplicates are ignored
+s1.add(7) | Adding an element to the set (in a unordered way)
+s1.remove(2) | Removing the specified element
+s1[0]//Not allowed | Indexing is not allowed
+s1[0]=3//Not allowed | Assignment is not allowed as indexing itself not possible
+len(s1)  | provides length
+sum(s1)  | provides sum
+max(s1)  | provides max
+set(list) | constructor creation for a set
+s1={1,2,3}<br> s2={3,4}<br> print(s1,s2) | Output-> {1,2}{3,4}
+s1.union(s2) | Output -> {1,2,3,4}
+s1.intersection(s2) | Output -> set() // An Empty set is returned, also it won't return {} because this is common between dict & set
+type() | Returns the type of a specific attribute
+s1.difference(s2) | Output->{1,2} , because 3 is common between both , that is subtracted and the remaining elements of s1 is returned
+s1.symmetric_difference(s2) | Output->{1,2,4} , here only common element is removed from both the sets and union is performed
+
+
+
+
