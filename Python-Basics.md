@@ -26,7 +26,9 @@ if age >=18:<br>&emsp;print("eligible")<br>elif age>21:<br>&emsp;print("Not Elig
 signal="red"<br> action= "stop" if signal=="red" else "go"<br> print(action) | Providing single line ternary condition,<br>output is stop 
 for i in range(1,5):<br>&emsp; print(i) <br> for i in range(1,9,2):<br> &emsp;print(i)<br> for i in range(10,0,-1):<br> &emsp;print(i)| It prints from 1,2,3,4(see here 5 is not included)<br> In second for loop it gets incremented by 2(3rd param)<br> In third for loop it gets decremented by 1
 cmd = input("Enter Command:")<br> while cmd != "quit":<br> &emsp;print(cmd)| Getting input from User and run while loop  
-
+or | Java's or symbol 
+and | Java's && Symbol 
+not | Java's ! Symbol
 
 Functions in Python:<br>
 
@@ -61,7 +63,8 @@ mat * 2 | Duplicates the matrix [ [10,20,30],[40,50,60],[10,20,30],[40,50,60]] <
 result = [x**2 for x in range(1,5)]<br> print(result) | {x^2 | x E (1,5)} Its also called List Comprehension
 result = [x**2 for x in range(1,10) if x > 5] | V(for all symbol) should be replaced with for loop , |(such that Symbol) should be replaced with if condition
  
-
+Strings:
+Python supports single quotes string, double quotes string, three quotes string(Used for preserving space)
 String DataStructure | Usage
 -- | --
 S = “Hello World” <br>print(S[0]) | Output : H<br> It can print specific character
@@ -76,3 +79,10 @@ a="hello"<br> b=a<br> c=str(a)<br> d=a[:]<br> e="hello" <br> f="hel"+""+"lo" <br
 print(s.index("e"))  | prints the index at which the element is present
 print(s.index("o"))  | Here is 'o' is present twice, but it checks from left side and return the first index
 print(s.index("o",5)) | Starting index for searching (5 is the starting index) 
+print(s.index("ll")) | Finds index even with 2 characters , Ex: 2
+print(s.upper()) <br> print(s.lower()) <br> print(s.title())  | Converts to UpperCase , lowerCase , TitleCase
+print(s.startswith("he"))|False
+print(web.lower().startswith("https")) | True
+email = '''Hi  <br>Hello <br>&emsp;World''' <br> print(email) | Spaces are preserved in this 3 quoted string
+length=3<br> s = "Length of this is"+str(length)<br> s = f"Length of this is {length}" | There are 2 ways to represent string and variable together ,<br> 1)str(number) and adding to String <br> 2)f"Str {variable}" <br> 
+    
