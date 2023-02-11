@@ -1,0 +1,1 @@
+1)To run terminal command in jupiter notebook , Add ! before the command For Ex: !cd <br>
