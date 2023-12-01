@@ -48,6 +48,8 @@ iv)It can have multiple inputs Ex: Age,Tumor Size<br>
 v)Ex: Predicting whether the person has tumor or not<br>
 
 
+
+
 # Unsupervised Learning :
 
 ### Types of Clustering :<br>
@@ -55,4 +57,9 @@ v)Ex: Predicting whether the person has tumor or not<br>
 &emsp;&emsp;&emsp;i)Clustering<br>
 &emsp;&emsp;&emsp;ii)Anomaly detection - Used in Financial systems to identify theft<br> 
 &emsp;&emsp;&emsp;iii)Dimensionality reduction - Compress data to a smaller dataset using fewer numbers<br>
+
+### Supervised Learning - Regression -> Linear Regression: <br>
+
+
+
 
