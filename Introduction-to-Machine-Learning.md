@@ -28,7 +28,7 @@ Ad,User info| click?(0/1)| Online advertising
 image,radar info|Position of other cars| Self-driving cars
 image of phone|defect?(0/1)|Visual inspection
 
-## Types of Supervised Learing:<br>
+### Types of Supervised Learing:<br>
 &emsp;&emsp;&emsp;i)Regression<br>
 &emsp;&emsp;&emsp;ii)Classification<br>
 
@@ -50,5 +50,9 @@ v)Ex: Predicting whether the person has tumor or not<br>
 
 # Unsupervised Learning :
 
+### Types of Clustering :<br>
 
+&emsp;&emsp;&emsp;i)Clustering<br>
+&emsp;&emsp;&emsp;ii)Anomaly detection - Used in Financial systems to identify theft<br> 
+&emsp;&emsp;&emsp;iii)Dimensionality reduction - Compress data to a smaller dataset using fewer numbers<br>
 
