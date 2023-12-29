@@ -1,0 +1,2 @@
+1.[Coursera ‐ Introduction to Machine Learning](https://github.com/VijayIndia/MachineLearning/wiki/1.Coursera-%E2%80%90-Introduction-to-Machine-Learning)<br>
+2.[Coursera ‐ Linear-Regression](https://github.com/VijayIndia/MachineLearning/wiki/2.Coursera-%E2%80%90-Linear-Regression)<br>
